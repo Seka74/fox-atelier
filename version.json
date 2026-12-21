@@ -1,7 +1,9 @@
 {
-  "version": "1.0.0",
-  "mandatory": false,
-  "pageUrl": "https://seka74.github.io/fox-atelier/",
-  "downloadUrl": "https://github.com/Seka74/fox-atelier/releases/latest/download/FOX_Atelier_Setup_v1.0.0.exe",
-  "notes": "الإصدار الرسمي الأول من FOX Atelier v1.0.0 — أوفلاين 100% + إعداد Xprinter الفوري + متابعة FOX Live."
+  "version": "2.0.0",
+  "file": "FOX_Atelier_Setup_v2.0.0.exe",
+  "sizeMB": 23.86,
+  "bytes": 25015145,
+  "sha256": "b1d5060e4de23fdf9d563a0baed1838e46220f5fdb2de6b7a92ffa00cbf4f211",
+  "downloadUrl": "https://github.com/Seka74/fox-atelier/releases/download/v2.0.0/FOX_Atelier_Setup_v2.0.0.exe",
+  "updatedAt": "2026-12-21T14:19:38.009Z"
 }
